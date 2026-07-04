@@ -1,0 +1,6 @@
+node_modules/
+.env
+.env.local
+.next/
+GOOFY DASHBOARD.xlsx
+import_data.py
